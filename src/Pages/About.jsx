@@ -1,6 +1,11 @@
+import Header from "../components/Header"
+import Footer from "../components/Footer"
+
 export default function About() {
 
     return (
+        <>
+        <Header/>
         <main className="container py-4">
         <p class="fs-1">About Airbnb</p>
         <div className="fs-5 text-faded">
@@ -11,6 +16,9 @@ export default function About() {
         </div>
         
         </main>
+        <Footer/>
+        </>
+        
     )
 
 }

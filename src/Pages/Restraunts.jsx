@@ -1,7 +1,13 @@
 import 'bootstrap/dist/css/bootstrap.min.css'
 
+import Header from '../components/Header';
+import Footer from '../components/Footer';
+
 export default function Restaurants() {
   return (
+    
+    <>
+    <Header/>
     <main className="container py-4">
         <p class="fs-1">Featured Styas</p>
 
@@ -114,5 +120,8 @@ export default function Restaurants() {
       
 
     </main>
+    <Footer/>
+    </>
+    
   );
 }
