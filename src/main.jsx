@@ -5,11 +5,13 @@ import {createBrowserRouter,RouterProvider} from "react-router-dom"
 import About from './Pages/About.jsx'
 import Restaurants from './Pages/Restraunts.jsx'
 import 'bootstrap/dist/css/bootstrap.min.css'
+import Stays from './Pages/Stays.jsx'
 
 const router = createBrowserRouter([
   {path:"/",element:<App/>},
-  {path:"/about",element:<About/>},
-  {path:"/restaurants",element:<Restaurants/>}
+  {path:"/restaurants",element:<About/>},
+  {path:"/about",element:<Restaurants/>},
+  {path:"stays/:stayId",element:<Stays/>}
   ])
 
 createRoot(document.getElementById('root')).render(

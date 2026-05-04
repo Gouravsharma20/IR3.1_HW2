@@ -3,6 +3,9 @@ import 'bootstrap/dist/css/bootstrap.min.css'
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 
+
+import {Link} from "react-router-dom"
+
 export default function Restaurants() {
   return (
     
@@ -23,6 +26,7 @@ export default function Restaurants() {
         <h5 className="card-title">Luxurious Taj Mahal View Apartment</h5>
         <p className="card-text">Wake up to a breathtaking view of the Taj Mahal from this luxurious apartment. Explore the rich history and beauty of this iconic monument right from your window.</p>
         <p className="card-text"><small className="text-body-secondary">Last updated 3 mins ago</small></p>
+        <Link to="/stays/1" className="btm btn-primary">see more</Link>
       </div>
     </div>
   </div>
@@ -49,6 +53,7 @@ export default function Restaurants() {
         <h5 className="card-title">Cozy Retreat in the Mountains</h5>
         <p className="card-text">scape to nature with this cozy mountain retreat. Enjoy tranquility and stunning views while being surrounded by lush forests and fresh mountain air.</p>
         <p className="card-text"><small className="text-body-secondary">Last updated 10 mins ago</small></p>
+        <Link to="/stays/2" className="btm btn-primary">see more</Link>
       </div>
     </div>
   </div>
@@ -69,6 +74,7 @@ export default function Restaurants() {
         <h5 className="card-title">Seaside Villa with Private Beach Access</h5>
         <p className="card-text">ndulge in luxury with this stunning seaside villa. Relax on pristine beaches, take a dip in the private pool, and soak up the sun in this exclusive coastal retreat.</p>
         <p className="card-text"><small className="text-body-secondary">Last updated 15 mins ago</small></p>
+        <Link to="/stays/3" className="btm btn-primary">see more</Link>
       </div>
     </div>
   </div>
@@ -105,6 +111,7 @@ export default function Restaurants() {
         <h5 className="card-title">Modern Loft in the City Center</h5>
         <p className="card-text">Experience urban living at its finest with this modern loft. Conveniently located in the city center, it offers style, comfort, and easy access to dining and entertainment options.</p>
         <p className="card-text"><small className="text-body-secondary">Last updated 20 mins ago</small></p>
+        <Link to="stays/4" className="btm btn-primary">see more</Link>
       </div>
     </div>
   </div>
